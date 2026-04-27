@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 output/
 english_audio/__pycache__/
+.ssh_known_hosts
