@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+output/
+english_audio/__pycache__/
